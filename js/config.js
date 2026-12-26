@@ -1,10 +1,10 @@
 /* ============================================================
    STRIVE Record - EDIT EVERYTHING HERE
-   Images: put files in the folders, or change the paths below.
+   Images: put all files in images/ (e.g. tzo-avatar.jpg).
    Text in [brackets] is a placeholder - replace it.
    ============================================================ */
 function artist(id, name) {
-  const dir = "images/artists/" + id + "/";
+  const dir = "images/" + id + "-";
   return {
     id: id,
     name: name,
